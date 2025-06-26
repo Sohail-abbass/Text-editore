@@ -1,0 +1,93 @@
+.article-list-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 24px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  font-family: 'Georgia', serif;
+}
+
+.list-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 8px;
+}
+
+.no-articles {
+  color: #888;
+  font-style: italic;
+}
+
+.article-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.article-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.article-item:last-child {
+  border-bottom: none;
+}
+
+.article-index {
+  margin-right: 12px;
+  font-weight: bold;
+  color: #888;
+}
+
+.article-link {
+  text-decoration: none;
+  font-size: 1.1rem;
+  color: #1b3452;
+  transition: color 0.2s ease;
+}
+
+.article-link:hover {
+  color: #023e8a;
+}
+.article-actions {
+  display: flex;
+  gap: 10px;
+  margin-left: auto;
+}
+
+.article-actions button,
+.article-actions a.view-btn {
+  padding: 6px 12px;
+  font-size: 0.9rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.edit-btn {
+  background-color: #31f36b;
+  color: #000;
+}
+
+.delete-btn {
+  background-color: #f72f2f;
+  color: #fff;
+}
+
+.view-btn {
+  background-color: #5893f1;
+  color: #fff;
+}
+
+.article-actions button:hover,
+.article-actions a.view-btn:hover {
+  opacity: 0.85;
+}
